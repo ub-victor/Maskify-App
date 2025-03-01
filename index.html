@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maskify App</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <img src="https://via.placeholder.com/100" alt="App Logo" class="logo">
+            <h1>Maskify App</h1>
+            <p class="summary">
+                This app masks sensitive information (e.g., credit card numbers) while displaying the last four characters. Perfect for secure data handling!
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <div class="input-section">
+            <input type="text" id="inputField" placeholder="Enter text to maskify">
+            <div class="button-group">
+                <button id="maskifyBtn" class="icon-button">
+                    <i class="fas fa-mask"></i> Maskify
+                </button>
+                <button id="resetBtn" class="icon-button reset">
+                    <i class="fas fa-redo"></i> Reset
+                </button>
+            </div>
+        </div>
+        <div class="output-section">
+            <p>Masked Result:</p>
+            <p id="outputResult"><i class="fas fa-shield-alt"></i> No result yet.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Check out my GitHub</h2>
+        <h2>👇🏿👇</h2>
+        <p>&copy; Ub-Victor - All Rights Reserved. Visit my <a href="https://github.com/ub-victor" target="_blank">GitHub</a>.</p>
+        <p>2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
